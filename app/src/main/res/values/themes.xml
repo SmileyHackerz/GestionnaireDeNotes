@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyApplication" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/noir</item>
+        <item name="colorPrimaryVariant">@color/gris</item>
+        <item name="colorOnPrimary">@color/blanc</item>
+        <item name="android:windowBackground">@color/couleur_fond</item>
+        <item name="android:textColorPrimary">@color/couleur_texte_principal</item>
+        <item name="android:textColorSecondary">@color/couleur_texte_secondaire</item>
+    </style>
+</resources>
